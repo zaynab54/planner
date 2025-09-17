@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>My Daily Planner</title>
+</head>
+<body>
+    <h1>MY DAILY PLANNER</h1>
+    <label for="datePicker">Choose a date:</label>
+    <input type="date" id="datePicker">
+    <p id="dayOutput"></p>
+
+    <h2>Choose the weather</h2>
+    
+    <button onclick="showSticker('sunny')">Sunny</button>
+    <button onclick="showSticker('cloudy')">Cloudy</button>
+    <button onclick="showSticker('rainy')">Rainy</button>
+    <button onclick="showSticker('snowy')">Snowy</button>
+    <button onclick="showSticker('hot')">Hot</button>
+    <button onclick="showSticker('cold')">Cold</button>
+
+    <div id="sticker"></div>
+   
+    <h2>Exercise</h2>
+    <label for="">Total minutes</label>
+    <input type="number" id="minutesNumber">
+    <label for="">Total steps</label>
+    <input type="number" id="nbofsteps">
+    <button onclick="checkNote()">Check</button>
+    <p id="Note"></p>
+
+    <h2>Self Care ToDo</h2>
+    <button id="addBtn1">Add</button>
+    <ul id="myList1"></ul>
+   
+
+    <h2>Things To Be done: </h2>
+    <button id="addBtn2">Add</button>
+    <ul id="myList2"></ul>
+    
+
+    <h2>I Am Grateful For </h2>
+    <button id="addBtn3">Add</button>
+    <ul id="myList3"></ul>
+
+    <h1>Have a Nice Day , Keep Going !!!</h1>
+    <script src="javascript.js"></script
+</body>
+</html>
